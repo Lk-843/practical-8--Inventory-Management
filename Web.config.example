@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<configuration>
+  <connectionStrings>
+    <!-- Replace YOUR_SERVER_NAME with your SQL Server instance name. -->
+    <add name="InventoryDB"
+         connectionString="Data Source=YOUR_SERVER_NAME;Initial Catalog=InventoryDB;Integrated Security=True;TrustServerCertificate=True"
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+  <system.web>
+    <compilation debug="true" targetFramework="4.8" />
+    <httpRuntime targetFramework="4.8" />
+  </system.web>
+</configuration>
